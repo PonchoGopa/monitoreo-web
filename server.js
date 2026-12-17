@@ -8,6 +8,7 @@ const app = express();
 // Lista de páginas a monitorear (modificable)
 const paginas = [
     'https://n127.dashboard.meraki.com/IRAPUATO/n/HVi19a_b/manage/nodes/new_list/overview?from=wireless%20overview&healthT0=1788364437.491&healthT1=1788368037.491',
+    'http://192.168.0.249/',
     'http://192.168.0.110/',
     'http://192.168.0.42/',
     'http://192.168.0.43/',

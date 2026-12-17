@@ -2,17 +2,19 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "iy6lprapvUYwOAj8Gwmhsb.pvbcGiWcFyw.xS0GJWdk-1791204724.2712257-1.0.1.1-IMiunXB7krC0ANQwmBDfOZx4BspUrc9IHiUQBb23GdnuyHX65z08dlnAi0O43iTYkoKXpTxhS0pG8D1KjFsLcv96qdUN4JtP2IxqWivAep17hUYHAn1oeWzUfQq8huRO",
+      "value": "HGQ8J_qLC23XFSrU6gde7TL9gDEBHAvVgYXWAl_71r0-1796646410.4069464-1.0.1.1-QVzMo3HK1TRf0nIKZjy4t96af39QfcD_aU50.1gQNl4is8zK0C4lc4Gw2CYUFcm6vTMrVrVJVbKpHJQGuc1xZnuSv9emDCkm7bmI5YUph1yR8p5GXbbR7kxpF3BZ9hd5",
       "domain": ".dashboard.meraki.com",
       "path": "/",
-      "expires": 1791206521.396484,
+      "expires": 1796648210.459622,
       "httpOnly": true,
       "secure": true,
-      "sameSite": "None"
+      "sameSite": "None",
+      "partitionKey": "https://meraki.com",
+      "_crHasCrossSiteAncestor": false
     },
     {
       "name": "_session_id_for_n88",
-      "value": "afa8837a085f4c0d2d5443377a91a633",
+      "value": "ee211e0d6218b110f630891917c54700",
       "domain": "n88.dashboard.meraki.com",
       "path": "/",
       "expires": -1,
@@ -22,17 +24,17 @@
     },
     {
       "name": "two_factor_auth",
-      "value": "MGQpA3T-CA7qoAsBad.Id8ClEQ3fEGaeRhixJe6lK9j13UPC79anKN8dtmxa2pNmUbFHugYScqsh5JWPNopeg.re3dlRhkq0iLV8T1_u86vg",
+      "value": "MGIFuyHq4ObjFuNmsf.KtK1aRLRH2w_G3OsrE_u_WwsW6tB4Mb5jxTeSb4i84f1dMun-azpHbdGAQR3yKKTBA.NQCfgMMklayzucJKboYmyQ",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1793886808.487651,
+      "expires": 1799324974.669098,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "dash_auth",
-      "value": "MGyJCt6BOqxM7n2PN5.2_zT8aTCUqHmZeW2VsX_ksVm3ancmHQWBOoB700SNa0LQ5GDAVWPKYYPKNTOEOPpj_jEUW_UkJceTFXkoRkHmxkVXGXt4X-6CbQ_OXPy0WKllTUH7nfGMq1tz7-HJDMC4znByHWJ6A9bLJm7fDTQKq6MurWB6yGMPzT70MxBLXwRqFNKTVGQGN66KO1JD7urg8CGlIUifJrHXBMHXaEmU6gwypoYr5p7FbAU2Jk4gmoxE9HtuufWKGEKHSFBN8Lx4jUReV8_plzlFFhegkvTbWHZYxJXQD-dy3WXpqapX5PoPuNurfz-Epwi.lrTGHacuCP2TndnzWIPr1A",
+      "value": "MGdKnn_Ral22QNSrf-.IyuKAbGfNDBUQbNLZWURTyer4llbFqnqp05kKowL1cQ5MyrrmyVHuDA3fBAkwfXrqI2p1YWHWDstoioxXQqthgm4z4X1c5cv2ofyMFgCiqR4dB8GkETG14AU9MeVGvemS4r9lkZ8wh0UYuukwnjggq62ej_1VlxAhPExtCpGQ_qJA__OlIr_4LZs5Qh2Wo5ITe0sVMENcmvFGKSx6cZgKEvkshUr3dIP5ccX6YT3Q_aJeO0B3wdakVAVhrTvb_X-Gz7HduIxNAKyG89HPO5isPz1J_ppXbCOKP3tFQi1LUfJ9__GMQn7Yvb8.Ey60jP-gm-ZsTA94vZbTYA",
       "domain": ".meraki.com",
       "path": "/",
       "expires": -1,
@@ -41,8 +43,28 @@
       "sameSite": "Lax"
     },
     {
+      "name": "dash_auth_cache_key",
+      "value": "13523b872097df8a78bc2724062d0e0f2b9c3bb131da9b25e11dfc723b2db6e8",
+      "domain": ".meraki.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cflb",
+      "value": "04dToTawH73mNb7UcBVCAy8xj6ArmrcqeZnuLHtHx1",
+      "domain": "ciscoadmin-privacy.my.onetrust.com",
+      "path": "/",
+      "expires": 1796648374.884226,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "_session_id_for_n127",
-      "value": "f9f7cc92a94c640cf32730f1c7ae597e",
+      "value": "5cf1663a6a54b3eb70dcda74b61c409c",
       "domain": "n127.dashboard.meraki.com",
       "path": "/",
       "expires": -1,
@@ -52,10 +74,10 @@
     },
     {
       "name": "_gid",
-      "value": "GA1.2.1273424538.1791204811",
+      "value": "GA1.2.1926123244.1796646577",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1791291217,
+      "expires": 1796732981,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
@@ -65,47 +87,47 @@
       "value": "1",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1791204870,
+      "expires": 1796646637,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
     },
     {
-      "name": "INGRESSCOOKIE",
-      "value": "\"ChExMC4zOC44Ny4yNDU6NTAwMBDh147WBg==\"",
-      "domain": "n127.dashboard.meraki.com",
-      "path": "/",
-      "expires": 1791208414.874143,
-      "httpOnly": true,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
       "name": "OptanonConsent",
-      "value": "isGpcEnabled=0&datestamp=Mon+Oct+05+2026+06%3A53%3A36+GMT-0600+(hora+est%C3%A1ndar+central)&version=202601.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=876eab16-bf53-4c1d-8358-a4189c777042&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=1%3A1%2C2%3A1%2C3%3A1%2C4%3A1&AwaitingReconsent=false",
+      "value": "isGpcEnabled=0&datestamp=Mon+Dec+07+2026+06%3A29%3A40+GMT-0600+(hora+est%C3%A1ndar+central)&version=202601.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=6aeb9d3b-e605-44bf-9aef-d304d0c7be67&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=1%3A1%2C2%3A1%2C3%3A1%2C4%3A1&crTime=1796646574673&AwaitingReconsent=false",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1822740816,
+      "expires": 1828182580,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
+      "name": "INGRESSCOOKIE",
+      "value": "\"ChIxMC4zOC4xNTcuMTQzOjUwMDAQxena2AY=\"",
+      "domain": "n127.dashboard.meraki.com",
+      "path": "/",
+      "expires": 1796650181.211721,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
       "name": "_ga",
-      "value": "GA1.1.1543643641.1791204811",
+      "value": "GA1.1.1841289424.1796646577",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1825764817.298371,
+      "expires": 1831206581.395029,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_DG2DVWGCGW",
-      "value": "GS2.1.s1791204814$o1$g1$t1791204817$j57$l0$h0",
+      "value": "GS2.1.s1796646580$o1$g1$t1796646581$j59$l0$h0",
       "domain": ".meraki.com",
       "path": "/",
-      "expires": 1825764817.327637,
+      "expires": 1831206581.556061,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
@@ -117,51 +139,51 @@
       "localStorage": [
         {
           "name": "_pendo_accountId.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"ttl\":1799844816717,\"value\":\"908460\"}"
+          "value": "{\"ttl\":1805286580334,\"value\":\"908460\"}"
+        },
+        {
+          "name": "dashboard-side-navigation-collapsed",
+          "value": "false"
         },
         {
           "name": "NRBA_SESSION",
-          "value": "{\"value\":\"d1ddad92beceaf3f\",\"inactiveAt\":1791206612727,\"expiresAt\":1791219212727,\"updatedAt\":1791204816917,\"sessionReplayMode\":0,\"sessionReplaySentFirstChunk\":false,\"sessionTraceMode\":0,\"traceHarvestStarted\":false,\"loggingMode\":0,\"logApiMode\":0,\"serverTimeDiff\":-2965,\"custom\":{},\"numOfResets\":0,\"consent\":false}"
+          "value": "{\"value\":\"b8b1a5d755f29ff0\",\"inactiveAt\":1796648378656,\"expiresAt\":1796660978656,\"updatedAt\":1796646580630,\"sessionReplayMode\":0,\"sessionReplaySentFirstChunk\":false,\"sessionTraceMode\":2,\"traceHarvestStarted\":false,\"loggingMode\":2,\"logApiMode\":2,\"serverTimeDiff\":-146,\"custom\":{},\"numOfResets\":0,\"consent\":false}"
         },
         {
           "name": "axios-cache:1000048313",
-          "value": "{\"state\":\"cached\",\"ttl\":60000,\"createdAt\":1791204814656,\"data\":{\"data\":{\"view\":{\"globalOverview\":true,\"mspPortal\":true,\"canViewAllNetworks\":true},\"write\":{\"organization\":true,\"createNetworks\":true}},\"status\":200,\"statusText\":\"\",\"headers\":{\"cache-control\":\"no-cache, no-store\",\"cf-cache-status\":\"DYNAMIC\",\"cf-ray\":\"a45c91fcdad64071-QRO\",\"content-encoding\":\"gzip\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Mon, 05 Oct 2026 12:53:37 GMT\",\"etag\":\"W/\\\"e858623946d0fcf5a0756f7535e42cd9\\\"\",\"expires\":\"Fri, 01 Jan 1990 00:00:00 GMT\",\"pragma\":\"no-cache\",\"referrer-policy\":\"strict-origin-when-cross-origin\",\"server\":\"cloudflare\",\"strict-transport-security\":\"max-age=31536000; includeSubDomains\",\"vary\":\"Accept-Encoding\",\"x-content-type-options\":\"nosniff\",\"x-download-options\":\"noopen\",\"x-frame-options\":\"sameorigin\",\"x-permitted-cross-domain-policies\":\"none\",\"x-request-id\":\"582dcf6bd1ed1778f97072a93ed348df\",\"x-robots-tag\":\"none\",\"x-runtime\":\"0.056861\",\"x-xss-protection\":\"1; mode=block, 1; mode=block\"},\"meta\":{\"revalidation\":{\"etag\":\"W/\\\"e858623946d0fcf5a0756f7535e42cd9\\\"\"},\"vary\":{}}}}"
+          "value": "{\"state\":\"cached\",\"ttl\":60000,\"createdAt\":1796646581522,\"data\":{\"data\":{\"view\":{\"globalOverview\":true,\"mspPortal\":true,\"canViewAllNetworks\":true},\"write\":{\"organization\":true,\"createNetworks\":true}},\"status\":200,\"statusText\":\"\",\"headers\":{\"cache-control\":\"no-cache, no-store\",\"cf-cache-status\":\"DYNAMIC\",\"cf-ray\":\"a663898dab70c2f9-IAH\",\"content-encoding\":\"gzip\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Mon, 07 Dec 2026 12:29:41 GMT\",\"etag\":\"W/\\\"e858623946d0fcf5a0756f7535e42cd9\\\"\",\"expires\":\"Fri, 01 Jan 1990 00:00:00 GMT\",\"pragma\":\"no-cache\",\"referrer-policy\":\"strict-origin-when-cross-origin\",\"server\":\"cloudflare\",\"strict-transport-security\":\"max-age=31536000; includeSubDomains\",\"vary\":\"Accept-Encoding\",\"x-content-type-options\":\"nosniff\",\"x-download-options\":\"noopen\",\"x-frame-options\":\"sameorigin\",\"x-permitted-cross-domain-policies\":\"none\",\"x-request-id\":\"0958bdb104a6c8f6fe62f5b1fe8868fd\",\"x-robots-tag\":\"none\",\"x-runtime\":\"0.040049\",\"x-xss-protection\":\"1; mode=block, 1; mode=block\"},\"meta\":{\"revalidation\":{\"etag\":\"W/\\\"e858623946d0fcf5a0756f7535e42cd9\\\"\"},\"vary\":{}}}}"
         },
         {
           "name": "_pendo_guides_blocked.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"ttl\":1791219216883,\"value\":\"0\"}"
+          "value": "{\"ttl\":1796660978867,\"value\":\"0\"}"
         },
         {
           "name": "ld:64de8e781e6a1e13f69cfe1a:$diagnostics",
-          "value": "{\"dataSinceDate\":1791204814382,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
+          "value": "{\"dataSinceDate\":1796646581330,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
         },
         {
           "name": "_pendo_visitorId.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"ttl\":1799844816717,\"value\":\"634444597505839545\"}"
+          "value": "{\"ttl\":1805286580334,\"value\":\"634444597505839545\"}"
         },
         {
           "name": "_pendo_meta.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"ttl\":1799844814331,\"value\":660520124}"
+          "value": "{\"ttl\":1805286578540,\"value\":356535064}"
         },
         {
           "name": "axios-cache:-131828220",
-          "value": "{\"state\":\"cached\",\"ttl\":60000,\"createdAt\":1791204814657,\"data\":{\"data\":{\"id\":\"N_634444597505855979\",\"organizationId\":\"908460\",\"productTypes\":[\"wireless\"],\"url\":\"https://n127.dashboard.meraki.com/IRAPUATO/n/HVi19a_b/manage/usage/list\",\"name\":\"IRAPUATO\",\"timeZone\":\"Mexico/General\",\"enrollmentString\":null,\"tags\":[],\"notes\":\"\",\"isBoundToConfigTemplate\":false,\"isVirtual\":false,\"details\":null},\"status\":200,\"statusText\":\"\",\"headers\":{\"cache-control\":\"no-cache, no-store\",\"cf-cache-status\":\"DYNAMIC\",\"cf-ray\":\"a45c91fcdade4071-QRO\",\"content-encoding\":\"gzip\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Mon, 05 Oct 2026 12:53:37 GMT\",\"etag\":\"W/\\\"ffebde4eb1b7bba58bdc1c3b79c6d5e5\\\"\",\"expires\":\"Fri, 01 Jan 1990 00:00:00 GMT\",\"pragma\":\"no-cache\",\"referrer-policy\":\"strict-origin-when-cross-origin\",\"server\":\"cloudflare\",\"strict-transport-security\":\"max-age=31536000; includeSubDomains\",\"vary\":\"Accept-Encoding, Origin\",\"x-content-type-options\":\"nosniff\",\"x-download-options\":\"noopen\",\"x-frame-options\":\"sameorigin\",\"x-permitted-cross-domain-policies\":\"none\",\"x-request-id\":\"7492c951fc25f3a51af3ad9485a32dc9\",\"x-robots-tag\":\"none\",\"x-runtime\":\"0.060815\",\"x-xss-protection\":\"1; mode=block, 1; mode=block\"},\"meta\":{\"revalidation\":{\"etag\":\"W/\\\"ffebde4eb1b7bba58bdc1c3b79c6d5e5\\\"\"},\"vary\":{}}}}"
+          "value": "{\"state\":\"cached\",\"ttl\":60000,\"createdAt\":1796646581516,\"data\":{\"data\":{\"id\":\"N_634444597505855979\",\"organizationId\":\"908460\",\"productTypes\":[\"wireless\"],\"url\":\"https://n127.dashboard.meraki.com/IRAPUATO/n/HVi19a_b/manage/usage/list\",\"name\":\"IRAPUATO\",\"timeZone\":\"Mexico/General\",\"enrollmentString\":null,\"tags\":[],\"notes\":\"\",\"isBoundToConfigTemplate\":false,\"isVirtual\":false,\"details\":null},\"status\":200,\"statusText\":\"\",\"headers\":{\"cache-control\":\"no-cache, no-store\",\"cf-cache-status\":\"DYNAMIC\",\"cf-ray\":\"a663898dab74c2f9-IAH\",\"content-encoding\":\"gzip\",\"content-type\":\"application/json; charset=utf-8\",\"date\":\"Mon, 07 Dec 2026 12:29:41 GMT\",\"etag\":\"W/\\\"ffebde4eb1b7bba58bdc1c3b79c6d5e5\\\"\",\"expires\":\"Fri, 01 Jan 1990 00:00:00 GMT\",\"pragma\":\"no-cache\",\"referrer-policy\":\"strict-origin-when-cross-origin\",\"server\":\"cloudflare\",\"strict-transport-security\":\"max-age=31536000; includeSubDomains\",\"vary\":\"Accept-Encoding, Origin\",\"x-content-type-options\":\"nosniff\",\"x-download-options\":\"noopen\",\"x-frame-options\":\"sameorigin\",\"x-permitted-cross-domain-policies\":\"none\",\"x-request-id\":\"a43fef0ce2fa2073b3b097d0152ab723\",\"x-robots-tag\":\"none\",\"x-runtime\":\"0.039790\",\"x-xss-protection\":\"1; mode=block, 1; mode=block\"},\"meta\":{\"revalidation\":{\"etag\":\"W/\\\"ffebde4eb1b7bba58bdc1c3b79c6d5e5\\\"\"},\"vary\":{}}}}"
         },
         {
           "name": "_pendo_sessionId.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"sessionId\":\"4klswd48tsEGS5nP\",\"timestamp\":1791204817312}"
+          "value": "{\"sessionId\":\"hzLDJUPyuf83Ns7u\",\"timestamp\":1796646581411}"
         },
         {
           "name": "ld:64e4fdfe8198b313bfc6e823:$diagnostics",
-          "value": "{\"dataSinceDate\":1791204812365,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
-        },
-        {
-          "name": "dashboard-c3-promo-session-key",
-          "value": "\"2026-09-24T19:02:32Z\""
+          "value": "{\"dataSinceDate\":1796646578542,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
         },
         {
           "name": "_pendo_utm.b64f3b9b-0b50-41cb-bbeb-2bc192917594",
-          "value": "{\"referrer\":\"n127.dashboard.meraki.com\"}"
+          "value": "{\"channel\":\"Referral\",\"referrer\":\"n88.dashboard.meraki.com\"}"
         }
       ]
     },
@@ -170,7 +192,7 @@
       "localStorage": [
         {
           "name": "ld:64e4fdfe8198b313bfc6e823:$diagnostics",
-          "value": "{\"dataSinceDate\":1791204722347,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
+          "value": "{\"dataSinceDate\":1796646411741,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
         }
       ]
     }
